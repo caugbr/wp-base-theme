@@ -1,0 +1,266 @@
+/* =========================================
+   BASE-THEME: CSS MAP & MINIMAL RESET
+   Arquivo: /assets/css/main.css
+   ========================================= */
+
+/* --- 1. RESET MÍNIMO & VARIÁVEIS --- */
+
+/* Variáveis globais de cor, fonte e espaçamento para fácil customização futura */
+:root {
+    --color-text: #111;
+    --color-bg: #fff;
+    --color-primary: #0066cc;
+    --color-border: #e0e0e0;
+    --color-muted: #666;
+    --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --spacing-unit: 1rem;
+    --max-width: 1100px;
+}
+
+/* Reset básico de box-sizing e remoção de margens/paddings padrão */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Configuração base do HTML e scroll suave */
+html {
+    font-size: 100%;
+    line-height: 1.5;
+    scroll-behavior: smooth;
+}
+
+/* Tipografia e fundo padrão do body */
+body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background: var(--color-bg);
+}
+
+/* Imagens e mídias responsivas */
+img, video, iframe {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Links padrão */
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+/* Estado hover/focus dos links */
+a:hover, a:focus {
+    text-decoration: underline;
+}
+
+/* --- 2. ESTRUTURA LAYOUT (header.php / footer.php) --- */
+
+/* Header principal do site (aberto em header.php) */
+.site-header {
+}
+
+/* Container interno do header para alinhamento */
+.site-header-inner {
+}
+
+/* Título do site (H1, linkado para home) */
+.site-title {
+}
+
+/* Descrição/tagline do site (exibida se definida nas configurações) */
+.site-description {
+}
+
+/* Main wrapper (aberto no header.php, fechado no footer.php) */
+#primary, .site-content {
+}
+
+/* Container interno de conteúdo usado em index.php, single.php, page.php, 404.php */
+.content-wrapper {
+}
+
+/* Footer principal do site (aberto em footer.php) */
+.site-footer {
+}
+
+/* Container interno do footer */
+.site-footer-inner {
+}
+
+/* --- 3. POSTS & PÁGINAS (template-parts/content*.php) --- */
+
+/* Wrapper de cada post/página. Recebe classes dinâmicas via post_class() */
+article {
+}
+
+/* Cabeçalho do artigo/página (contém o título) */
+.entry-header {
+}
+
+/* Título da entrada (H1 em single/page, H2 em listagens) */
+.entry-title {
+}
+
+/* Metadados do post (data, autor - presente em content-single.php) */
+.entry-meta {
+}
+
+/* Span com o nome/link do autor */
+.byline {
+}
+
+/* Resumo do post (the_excerpt) usado em listagens/archives */
+.entry-summary {
+}
+
+/* Conteúdo completo do post/página (the_content) */
+.entry-content {
+}
+
+/* Rodapé do artigo (tags, link "leia mais") */
+.entry-footer {
+}
+
+/* Link "Leia mais" presente em listagens */
+.read-more {
+}
+
+/* Container de tags gerado por the_tags() */
+.tags {
+}
+
+/* Paginação interna para posts longos (wp_link_pages em content-page.php) */
+.page-links {
+}
+
+/* --- 4. ESTADOS & MENSAGENS (content-none.php / 404.php) --- */
+
+/* Seção exibida quando não há posts ou resultados */
+.no-results {
+}
+
+/* Cabeçalho genérico para seções de arquivo, busca ou 404 */
+.page-header {
+}
+
+/* Título principal para páginas de estado (404, sem resultados) */
+.page-title {
+}
+
+/* Conteúdo explicativo + formulário de busca */
+.page-content {
+}
+
+/* --- 5. NAVEGAÇÃO & PAGINAÇÃO (index.php / archive.php) --- */
+
+/* Wrapper da paginação gerada por the_posts_pagination() */
+.pagination {
+}
+
+/* Lista interna de links da paginação */
+.nav-links {
+}
+
+/* Links numéricos individuais da paginação */
+.page-numbers {
+}
+
+/* Estado da página atualmente ativa */
+.current {
+}
+
+/* Botões de navegação "Anterior" e "Próximo" */
+.prev, .next {
+}
+
+/* Reticências (...) quando a paginação pula páginas */
+.dots {
+}
+
+/* --- 6. COMENTÁRIOS (comments.php) --- */
+
+/* Área principal de comentários */
+.comments-area {
+}
+
+/* Título com contagem de comentários */
+.comments-title {
+}
+
+/* Lista ordenada de comentários (wp_list_comments) */
+.comment-list {
+}
+
+/* Item individual de comentário */
+.comment {
+}
+
+/* Corpo/texto do comentário */
+.comment-body {
+}
+
+/* Autor e avatar do comentário */
+.comment-author {
+}
+
+/* Wrapper do formulário de resposta/comentário */
+.comment-respond {
+}
+
+/* Formulário gerado por comment_form() */
+.comment-form {
+}
+
+/* Mensagem exibida quando comentários estão desativados */
+.no-comments {
+}
+
+/* Link "Responder" em cada comentário */
+.reply {
+}
+
+/* --- 7. FORMULÁRIOS & BUSCA (WP defaults) --- */
+
+/* Formulário de busca (get_search_form) */
+.search-form {
+}
+
+/* Campo de input da busca */
+.search-field {
+}
+
+/* Botão de envio da busca */
+.search-submit {
+}
+
+/* Asterisco ou label de campo obrigatório em formulários WP */
+.required {
+}
+
+/* Classe padrão do WP para esconder visualmente mas manter acessível */
+.screen-reader-text {
+}
+
+/* --- 8. CLASSES DINÂMICAS DO WORDPRESS (Referência Rápida) --- */
+
+/* Injetadas automaticamente por body_class() no <body>:
+   .home, .blog, .archive, .search, .single, .page, .error404,
+   .logged-in, .admin-bar, .singular, .no-sidebar
+*/
+
+/* Injetadas automaticamente por post_class() no <article>:
+   .post, .page, .attachment,
+   .type-post, .type-page,
+   .status-publish, .format-standard,
+   .category-x, .tag-y,
+   .hentry, .sticky
+*/
+
+/* Exemplos de uso futuro para CSS condicional sem precisar de PHP:
+   .single .entry-title { font-size: 2rem; }
+   .archive .entry-title { font-size: 1.5rem; }
+   .home .site-header { background: #f8f9fa; }
+*/

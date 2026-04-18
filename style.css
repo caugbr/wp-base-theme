@@ -1,0 +1,19 @@
+/*
+Theme Name: Base Theme
+Theme URI: https://exemplo.com/base-theme
+Author: Seu Nome
+Author URI: https://exemplo.com
+Description: Tema clássico e minimalista para WordPress.
+Version: 1.0.0
+Requires at least: 5.0
+Tested up to: 6.5
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: base-theme
+Tags: one-column, custom-menu, translation-ready
+*/
+
+/* 
+   ⚠️ Não coloque estilos de layout aqui. 
+   Use /assets/css/main.css para manter o tema limpo e versionável.
+*/
